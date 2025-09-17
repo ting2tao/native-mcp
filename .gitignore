@@ -1,0 +1,10 @@
+tmp/
+.env
+.env.test
+*.pyc
+.vscode/
+.idea/
+.venv/
+/chart/sealedsecrets/prod/unsealsecret.yaml
+/chart/sealedsecrets/test/unsealsecret.yaml
+/chart/sealedsecrets/uat/unsealsecret.yaml
